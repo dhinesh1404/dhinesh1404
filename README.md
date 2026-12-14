@@ -28,9 +28,9 @@ A salon booking application with role-based workflows for clients, designers, an
 
 [Frontend repository](https://github.com/gsc-lab/cs25-3-kimhadiii-frontend) · [Backend repository](https://github.com/gsc-lab/cs25-3-kimhadiii-backend)
 
-### Autonomous Car · Completed team project
+### Autonomous Car · Individual project
 
-A team autonomous car project.
+A solo autonomous car project.
 
 [View the project repository](https://github.com/dhinesh1404/dhinesh-RC-car---Team---GOAT.)
 
